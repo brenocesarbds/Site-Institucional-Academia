@@ -15,7 +15,7 @@ const modalidades = [
         tipo: "Alta Performance",
         nome: "Cross Training",
         texto: "Metodologia de condicionamento extremo que integra ginástica, levantamento de peso olímpico (LPO) e atividades",
-        foto: "../imagens/cross.jpg",
+        foto: "cross.jpg",
     },
     {
         tipo: "Cardiovascular",
@@ -62,7 +62,7 @@ function mostrarModalidades(lista) {
     container.innerHTML += `
             <div class="col-lg-3 col-md-6">
                 <div class="modalidades-item">
-                    <div class="modalidades-foto" style="background-image: url(../imagens/${modalidades.foto});">
+                    <div class="modalidades-foto" style="background-image: url(imagens/${modalidades.foto});">
                         <div class="modalidades-tipo">
                             ${modalidades.tipo}
                         </div>
